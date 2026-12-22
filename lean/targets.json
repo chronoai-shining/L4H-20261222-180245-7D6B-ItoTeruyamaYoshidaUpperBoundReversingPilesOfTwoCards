@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ac8c17e5010bde90d2dda364428002d853da086532cf573afdedf4c61c6c911f",
-      "source": {
-        "revision": "f95643917fa3f036d478ff33752a26a94ce5db3e",
-        "path": "README.md",
-        "sha256": "a81631e830aee75c6ef81d9d63462374ab73bc05f0822a52fce469af346e4930",
-        "authors": [
-          "Hiro Ito",
-          "Junichi Teruyama",
-          "Yuichi Yoshida"
-        ],
-        "locator": "Page 1, Section 1, third paragraph, the algorithm of Ito, Teruyama and Yoshida with fewer than two thirds of n squared moves",
-        "prior_credit": "Hiro Ito, Junichi Teruyama and Yuichi Yoshida prove this in An almost optimal algorithm for Winkler's sorting pairs in bins, Progress in Informatics 9 (2012), Theorem 1, for every number of bins from two on, by a recursive algorithm whose swaps they count in Lemma 2. The selected edition cites the result without proof."
-      },
       "reading": {
         "en": {
           "statement": "For every $n\\ge2$, the order of the $n$ piles $\\{1,1\\},\\dots,\\{n,n\\}$ can be reversed with fewer than $2n^2/3$ moves; in particular $a(n)<2n^2/3$.",
@@ -37,7 +23,45 @@
           "title": "少于 n 平方的三分之二步即可反转 n 堆每堆两张牌",
           "value": "结合 Winkler 下界，这一结果将最少步数确定在堆数平方的三分之二附近，误差为低阶项。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "One pile is left out, as in Theorem 1 of Ito, Teruyama and Yoshida; it needs no move. The inequality is strict.",
+        "correspondence": {
+          "conclusion": "Some run of k moves reverses the n piles, where three times k is less than twice the square of n.",
+          "correspondence": "Fewer than two thirds of the square of n moves means that three times the number of moves is less than twice the square of n, which avoids division. Card names follow the starting piles; the article names balls by their destination bins, which renames the cards without changing any number of moves.",
+          "definitions": "pileSolvable n k says that some run of exactly k moves leads from pileStart n to pileGoal n, with pileMove as for the lower bound.",
+          "hypotheses": "n is at least two.",
+          "reviewer": "site-review-xht2xaILADdru1Fs9Tn9PafWdeOOFs_R1lVVm3Cmk14",
+          "scope": "Every number of piles from two on.",
+          "source_statement": "Page 1, Section 1, third paragraph, the algorithm of Ito, Teruyama and Yoshida with fewer than two thirds of n squared moves: Ito, Teruyama and Yoshida [3] gave a recursive algorithm using fewer than 2n^2/3 moves"
+        },
+        "dependencies": "Mathlib with file-scope definitions of the positions of the card puzzle as maps from the piles to multisets of cards, the starting and reversed positions, one exchange between adjacent piles, runs and solvability with a given number of moves, the least number of moves, Winkler's bound as a natural number quotient and the renaming of every card to its mirror card.",
+        "domains": "Numbers of piles and of moves are natural numbers, and the inequality is between natural numbers.",
+        "evidence": {
+          "audit_sha256": "fbd7e3818d98371d1af42f3359c2881d54b60514fd31f4572b185d176e8afba0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c1b5f59d521349620c55a491c05a0c53f69383f77ad79272f0cb2d277afb2cae"
+        },
+        "nonvacuity": "For six piles the search finds a run of twenty-three moves, and three times twenty-three is less than twice thirty-six.",
+        "preparer": "site-publication-f95643917fa3f036d478ff33752a26a94ce5db3e",
+        "reviewer": "site-review-xht2xaILADdru1Fs9Tn9PafWdeOOFs_R1lVVm3Cmk14",
+        "source_sha256": "a81631e830aee75c6ef81d9d63462374ab73bc05f0822a52fce469af346e4930",
+        "target_digest": "ac8c17e5010bde90d2dda364428002d853da086532cf573afdedf4c61c6c911f"
+      },
+      "source": {
+        "authors": [
+          "Hiro Ito",
+          "Junichi Teruyama",
+          "Yuichi Yoshida"
+        ],
+        "locator": "Page 1, Section 1, third paragraph, the algorithm of Ito, Teruyama and Yoshida with fewer than two thirds of n squared moves",
+        "path": "README.md",
+        "prior_credit": "Hiro Ito, Junichi Teruyama and Yuichi Yoshida prove this in An almost optimal algorithm for Winkler's sorting pairs in bins, Progress in Informatics 9 (2012), Theorem 1, for every number of bins from two on, by a recursive algorithm whose swaps they count in Lemma 2. The selected edition cites the result without proof.",
+        "revision": "f95643917fa3f036d478ff33752a26a94ce5db3e",
+        "sha256": "a81631e830aee75c6ef81d9d63462374ab73bc05f0822a52fce469af346e4930"
+      },
+      "state": "ready",
+      "target_digest": "ac8c17e5010bde90d2dda364428002d853da086532cf573afdedf4c61c6c911f"
     }
   }
 }
