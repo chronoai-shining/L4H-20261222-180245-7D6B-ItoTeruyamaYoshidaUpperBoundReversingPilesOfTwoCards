@@ -9,5 +9,35 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-180245-7D6B-ItoTeruyamaYoshidaUpperBoundReversingPilesOfTwoCards",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ac8c17e5010bde90d2dda364428002d853da086532cf573afdedf4c61c6c911f",
+      "source": {
+        "revision": "f95643917fa3f036d478ff33752a26a94ce5db3e",
+        "path": "README.md",
+        "sha256": "a81631e830aee75c6ef81d9d63462374ab73bc05f0822a52fce469af346e4930",
+        "authors": [
+          "Hiro Ito",
+          "Junichi Teruyama",
+          "Yuichi Yoshida"
+        ],
+        "locator": "Page 1, Section 1, third paragraph, the algorithm of Ito, Teruyama and Yoshida with fewer than two thirds of n squared moves",
+        "prior_credit": "Hiro Ito, Junichi Teruyama and Yuichi Yoshida prove this in An almost optimal algorithm for Winkler's sorting pairs in bins, Progress in Informatics 9 (2012), Theorem 1, for every number of bins from two on, by a recursive algorithm whose swaps they count in Lemma 2. The selected edition cites the result without proof."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $n\\ge2$, the order of the $n$ piles $\\{1,1\\},\\dots,\\{n,n\\}$ can be reversed with fewer than $2n^2/3$ moves; in particular $a(n)<2n^2/3$.",
+          "title": "Fewer than two thirds of n squared moves reverse n piles of two cards",
+          "value": "Together with Winkler's lower bound this pins the least number of moves to within a lower order term of two thirds of the square of the number of piles."
+        },
+        "zh": {
+          "statement": "对每个 $n\\ge2$，$n$ 堆 $\\{1,1\\},\\dots,\\{n,n\\}$ 的顺序可以用少于 $2n^2/3$ 步反转；特别地 $a(n)<2n^2/3$。",
+          "title": "少于 n 平方的三分之二步即可反转 n 堆每堆两张牌",
+          "value": "结合 Winkler 下界，这一结果将最少步数确定在堆数平方的三分之二附近，误差为低阶项。"
+        }
+      }
+    }
+  }
 }
