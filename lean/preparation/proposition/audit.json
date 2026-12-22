@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Strict inequality is preserved. The lower bound is quadratic with coefficient two thirds asymptotically, so the statement leaves a nonzero gap for every finite n.",
+      "clause": "source-claim",
+      "conclusion": "The source attributes a strict two-thirds quadratic upper bound to Ito, Teruyama and Yoshida. Their Theorem 1 gives that strict bound, while the target retains the existence conclusion rather than a particular algorithm.",
+      "definitions": "The source attributes a strict two-thirds quadratic upper bound to Ito, Teruyama and Yoshida. Their Theorem 1 gives that strict bound, while the target retains the existence conclusion rather than a particular algorithm.",
+      "dependencies": "The frozen target elaborated independently with the pinned Lean environment and no task-specific axioms.",
+      "hypotheses": "The source attributes a strict two-thirds quadratic upper bound to Ito, Teruyama and Yoshida. Their Theorem 1 gives that strict bound, while the target retains the existence conclusion rather than a particular algorithm.",
+      "nonvacuity": "Strict inequality is preserved. The lower bound is quadratic with coefficient two thirds asymptotically, so the statement leaves a nonzero gap for every finite n.",
+      "quantifiers": "The source attributes a strict two-thirds quadratic upper bound to Ito, Teruyama and Yoshida. Their Theorem 1 gives that strict bound, while the target retains the existence conclusion rather than a particular algorithm.",
+      "scope_and_credit": "Ito, Teruyama and Yoshida, Progress in Informatics 9, introduction, https://www.nii.ac.jp/pi/n9/9_3.pdf; Strehler page 1.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c1b5f59d521349620c55a491c05a0c53f69383f77ad79272f0cb2d277afb2cae",
+  "repository": "lean4human/L4H-20261222-180245-7D6B-ItoTeruyamaYoshidaUpperBoundReversingPilesOfTwoCards",
+  "reviewer_operation": "site-review-xht2xaILADdru1Fs9Tn9PafWdeOOFs_R1lVVm3Cmk14",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source attributes a strict two-thirds quadratic upper bound to Ito, Teruyama and Yoshida. Their Theorem 1 gives that strict bound, while the target retains the existence conclusion rather than a particular algorithm. Strict inequality is preserved. The lower bound is quadratic with coefficient two thirds asymptotically, so the statement leaves a nonzero gap for every finite n.",
+  "source_digest": "a81631e830aee75c6ef81d9d63462374ab73bc05f0822a52fce469af346e4930",
+  "target_id": "proposition"
+}

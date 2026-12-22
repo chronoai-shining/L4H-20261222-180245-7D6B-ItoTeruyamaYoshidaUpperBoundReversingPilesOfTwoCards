@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Ito, Teruyama and Yoshida [3] gave a recursive algorithm using fewer than 2n^2/3 moves",
+      "id": "source-claim",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 2 ≤ n → ∃ k : ℕ, 3 * k < 2 * n ^ 2 ∧ pileSolvable n k",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-f95643917fa3f036d478ff33752a26a94ce5db3e",
+  "reading": {
+    "en": {
+      "contribution": "Lean statement for every number of piles from two on, asserting a reversing run whose length times three is less than twice the square of the number of piles.",
+      "credit": "Hiro Ito, Junichi Teruyama and Yuichi Yoshida prove this in An almost optimal algorithm for Winkler's sorting pairs in bins, Progress in Informatics 9 (2012), Theorem 1, for every number of bins from two on, by a recursive algorithm whose swaps they count in Lemma 2. The selected edition cites the result without proof.",
+      "motivation": "Together with Winkler's lower bound this pins the least number of moves to within a lower order term of two thirds of the square of the number of piles.",
+      "statement": "For every $n\\ge2$, the order of the $n$ piles $\\{1,1\\},\\dots,\\{n,n\\}$ can be reversed with fewer than $2n^2/3$ moves; in particular $a(n)<2n^2/3$.",
+      "title": "Fewer than two thirds of n squared moves reverse n piles of two cards"
+    },
+    "zh": {
+      "contribution": "Lean 命题对从两堆起的每个堆数断言存在一个反转操作序列，其长度的三倍小于堆数平方的两倍。",
+      "credit": "Hiro Ito、Junichi Teruyama 与 Yuichi Yoshida 在 An almost optimal algorithm for Winkler's sorting pairs in bins（Progress in Informatics 第 9 期，2012 年）定理 1 中对从两个箱子起的每个箱子数证明了这一点，所用递归算法的交换次数在引理 2 中计数。本版引用该结果而未给出证明。",
+      "motivation": "结合 Winkler 下界，这一结果将最少步数确定在堆数平方的三分之二附近，误差为低阶项。",
+      "statement": "对每个 $n\\ge2$，$n$ 堆 $\\{1,1\\},\\dots,\\{n,n\\}$ 的顺序可以用少于 $2n^2/3$ 步反转；特别地 $a(n)<2n^2/3$。",
+      "title": "少于 n 平方的三分之二步即可反转 n 堆每堆两张牌"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-180245-7D6B-ItoTeruyamaYoshidaUpperBoundReversingPilesOfTwoCards",
+  "review_scope": {
+    "boundary_cases": "One pile is left out, as in Theorem 1 of Ito, Teruyama and Yoshida; it needs no move. The inequality is strict.",
+    "correspondence": {
+      "conclusion": "Some run of k moves reverses the n piles, where three times k is less than twice the square of n.",
+      "correspondence": "Fewer than two thirds of the square of n moves means that three times the number of moves is less than twice the square of n, which avoids division. Card names follow the starting piles; the article names balls by their destination bins, which renames the cards without changing any number of moves.",
+      "definitions": "pileSolvable n k says that some run of exactly k moves leads from pileStart n to pileGoal n, with pileMove as for the lower bound.",
+      "hypotheses": "n is at least two.",
+      "reviewer": "site-review-xht2xaILADdru1Fs9Tn9PafWdeOOFs_R1lVVm3Cmk14",
+      "scope": "Every number of piles from two on.",
+      "source_statement": "Page 1, Section 1, third paragraph, the algorithm of Ito, Teruyama and Yoshida with fewer than two thirds of n squared moves: Ito, Teruyama and Yoshida [3] gave a recursive algorithm using fewer than 2n^2/3 moves"
+    },
+    "dependencies": "Mathlib with file-scope definitions of the positions of the card puzzle as maps from the piles to multisets of cards, the starting and reversed positions, one exchange between adjacent piles, runs and solvability with a given number of moves, the least number of moves, Winkler's bound as a natural number quotient and the renaming of every card to its mirror card.",
+    "domains": "Numbers of piles and of moves are natural numbers, and the inequality is between natural numbers.",
+    "nonvacuity": "For six piles the search finds a run of twenty-three moves, and three times twenty-three is less than twice thirty-six.",
+    "preparer": "site-publication-f95643917fa3f036d478ff33752a26a94ce5db3e",
+    "reviewer": "site-review-xht2xaILADdru1Fs9Tn9PafWdeOOFs_R1lVVm3Cmk14",
+    "source_sha256": "a81631e830aee75c6ef81d9d63462374ab73bc05f0822a52fce469af346e4930",
+    "target_digest": "ac8c17e5010bde90d2dda364428002d853da086532cf573afdedf4c61c6c911f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hiro Ito",
+      "Junichi Teruyama",
+      "Yuichi Yoshida"
+    ],
+    "locator": "Page 1, Section 1, third paragraph, the algorithm of Ito, Teruyama and Yoshida with fewer than two thirds of n squared moves",
+    "path": "README.md",
+    "prior_credit": "Hiro Ito, Junichi Teruyama and Yuichi Yoshida prove this in An almost optimal algorithm for Winkler's sorting pairs in bins, Progress in Informatics 9 (2012), Theorem 1, for every number of bins from two on, by a recursive algorithm whose swaps they count in Lemma 2. The selected edition cites the result without proof.",
+    "revision": "f95643917fa3f036d478ff33752a26a94ce5db3e",
+    "sha256": "a81631e830aee75c6ef81d9d63462374ab73bc05f0822a52fce469af346e4930"
+  },
+  "source_digest": "a81631e830aee75c6ef81d9d63462374ab73bc05f0822a52fce469af346e4930",
+  "sources": {
+    "README.md": {
+      "sha256": "a81631e830aee75c6ef81d9d63462374ab73bc05f0822a52fce469af346e4930"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n/-- A position of the card puzzle with `n` piles: pile `i` holds a multiset of cards, and each\ncard is named by the pile where it starts. -/\nabbrev PilePosition (n : ℕ) := Fin n → Multiset (Fin n)\n\n/-- The starting position: pile `i` holds two copies of card `i`. -/\ndef pileStart (n : ℕ) : PilePosition n := fun i => {i, i}\n\n/-- The target position with the order of the piles reversed: pile `i` holds two copies of\ncard `Fin.rev i`, the card that starts in the mirror pile. -/\ndef pileGoal (n : ℕ) : PilePosition n := fun i => {Fin.rev i, Fin.rev i}\n\n/-- One move transposes a card `x` of pile `i` with a different card `y` of the adjacent\npile `j`, the pile just right of `i`. -/\ndef pileMove (n : ℕ) (p q : PilePosition n) : Prop :=\n  ∃ i j : Fin n, j.val = i.val + 1 ∧ ∃ x ∈ p i, ∃ y ∈ p j, x ≠ y ∧\n    q = Function.update (Function.update p i (y ::ₘ (p i).erase x)) j (x ::ₘ (p j).erase y)\n\n/-- `pileRun n k p`: the positions `p 0, p 1, ..., p k` start at the starting position, finish\nat the reversed position, and consecutive positions differ by one move. -/\ndef pileRun (n k : ℕ) (p : ℕ → PilePosition n) : Prop :=\n  p 0 = pileStart n ∧ p k = pileGoal n ∧ ∀ t < k, pileMove n (p t) (p (t + 1))\n\n/-- `pileSolvable n k`: some sequence of exactly `k` moves reverses the order of the piles. -/\ndef pileSolvable (n k : ℕ) : Prop :=\n  ∃ p : ℕ → PilePosition n, pileRun n k p\n\n/-- Ito, Teruyama and Yoshida: for every `n ≥ 2` some sequence of fewer than `2 * n ^ 2 / 3`\nmoves reverses the order of the `n` piles. -/\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 2 ≤ n → ∃ k : ℕ, 3 * k < 2 * n ^ 2 ∧ pileSolvable n k\n",
+    "state": "preparing",
+    "target_digest": "ac8c17e5010bde90d2dda364428002d853da086532cf573afdedf4c61c6c911f"
+  },
+  "target_id": "proposition"
+}
